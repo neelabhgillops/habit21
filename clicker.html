@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>Clicker</title>
+<meta name="claude:search" content="A tally counter for phones. One huge tap button adds to the count, with undo, reset, step sizes of 1, 5 or 10, and several named counters that are saved on the device. Installs to the home screen like an app.">
+<meta name="theme-color" content="#EDF0F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1320" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Clicker">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIkNsaWNrZXIiLCAic2hvcnRfbmFtZSI6ICJDbGlja2VyIiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiNFREYwRjQiLCAidGhlbWVfY29sb3IiOiAiI0VERjBGNCIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQUxRQUFBQzBDQUlBQUFDeXI1RmxBQUFGdEVsRVFWUjRYdTNkdjJ2Y2RSekg4ZThsMGZ5cUpPMUZHazBjMUE3YVNLbVRpa05GS1lJSU90akJ5Y2xCS0lxRGdvTlFXcHhjL0FjRVIxZmRkTkU2U0lzS1ZUSGR0QWl4aHRRVURtdlNORDhjQWlGY2NwZTgwL3U4ZjMyZmo3bmZ5MzNlZWQzcjg3a2Z1VGJHcDJZcVlEZDlqQVdkRUE0UURzalJIS0E1SUVkemdPYUFITTBCbWdOeU5BZG9Ec2pSSEtBNUlFZHpnT2FBSE0wQm1nTnlOQWRvRHNqUkhLQTVJRWR6Z09hQUhNMEJtZ055TkFkb0RzZ055Qy9KNE9Zcmo0aVdjZmlMMzBYL1BvZEdUZjZRV3BxRzdtcVNsY3poNkcwZ09ra2NsSVRoME1uRVR2bFNraWNjVnBsSW5KSU00ZkFUaSswU0ZFbmdjUGpNUktZaWlmb2lXSlJrVkZXa3U5b21Ybk1FaWtXYmNCdE5wSERFalVYUXMwaVliU1ZITW1MdE1nR2FJMDBzd3UweTNwc2phekpDVklqcmNDUk94aWJuQzNTNnJUaWZXcy81ZkNManNUbnFsZ3kzRmVJdUhEVk1odHN0eGxjNGFwc01uL2x3Rkk2YUo4TmhQcnlFZzJSczhUTUtGK0h3TXc0bm5BekVQaHhPQnVHTmg3RVloOFBEQ053eUg0NXhPT0NaWlRqTUh4bisyWTdJTEJ5Mnl3N0VjRkEyNFRCY2NFUlc0N0lKQjBJd0NJZlY0eUEwazZGcGg4TmtrVG5vajA0N0hBaEVOUno2MlU5R2VZQ3E0VUFzZXVGUVRuMVdtbU5VQ29mbWt0SlRHNlpTT0JBUjRVQkhHdUZRcThINjBCbXBSamdRVlBGdzZHUzhoaFFHVzlQdkllMnQxcDMxYzdPTG4xMXJiZXgydXhkbW1tZVBqZlgySitvZ0hIZnJ5Nzl1dmYvcmpmbmx0YnU5SVgvS2Jpc0sxV2RvYm1uMTljdC92L0hEdkZVeVNvK1g1amlJOVkzcTAydXQ4N09MLzY2dUgrVDZJQWlIMkcrdGxYZXVMUHgwODdiNHltZ0tiaXVsUzAvZjh0ckcrZG5GNTc2ZDg1T01va09tT2ZicjRzTFN1ei9mK09QV25mMWVFRi95Y0x4OVplRnFhNlh0MS9SMGMrakNURlA2dTN2dmwzb2xvNnF5aCtOcWErWEhIWWVENW1DL05CbmQzVGZROTB4ejZPdjUvM3A3cytaS25UbUs3b1d1dlB6QTZPVVhwbCtiUG1SMXI4cU5Pdm0yVXRTRHd3TWZuMmkrTkRsYTlLY1lJaHdIMGRlbzNueDQ3TVBIRDQ4T2xLcGVEd2lIMklteHdVOU9Uanc1UGlpK01ockNJVERTMy9qZ3NTTnZQVHJXM3hCY0ZWZVJWaXgzUkRKMCt1aklwZWNmT252TVl6SUtEWnptMksrUG5oQy9OQkpka2VaQURvUURIUVhlVm02dmJ5eXU3UEVSbTVYZDNsRmZYdHU0dnJ6YVBSUVQ5L2JmMDFlUFkyZktjRno2Wi9uVjc2OGY0SUYvY1dIcCtGZC9kci93bTFOVEoydndaTFU3dGhWMFJEaEFPQ0JIYzREbWdCek5nWXl2YzV5NmYzalA5eFJPZnplMzg1TmdMMDZPZlA3VUpLSFlFODBCemh5UW96bWcyeHcrLzVmVXhBb05uT2FBYm5NZ0I1b0ROQWZrU2pWSG9TTVNkaW8zNmxMaFFBS0JQeWE0SDg5T0RCOGRhbDlqSGY0ZXFTZVNoK1BjOFNNOUdWTTlGZHhXeXUyRjJGSjB5QVhEZ2VnSUI0eGU1eWhhZWlnOVhwb0RIU1YvdHFMbXpQU2hNM2JmL0ZSSThlWW9YWDIxcFREWTR1RkFYQnJoVU1oNDNlaU1WQ01jQ0lwd3dPaDFqaTA2TlZnVGFzUFVhdzYxSmVXbU9VYTljQ0FjMVhCb3BqNGw1UUdxaGdPeGFJZERPZnVaNkk5T094eFZaYkRJQlBTVFVWVVc0VUFVQnMxQmVVaVoxSVpsYzFndE9CekRRZGsweHliRFpVZGhPeUxMY01BNTQzRFlQaktjTXgrT2NUallYRG94VDRibGdYUTdENE53eGNsQTdKdUR3MmtiSjhudzBoemtZNHVmWlBnS0IrY1BWOGx3RjQ0NjU4TmJNanlHbzU3NWNKaU1xcW9hNDFNenJnN3EyKzM1MWVZSitJekZKaS9QVm5ibGVYQTk0WHlCcnNPUmU0dHhuZ3p2MjByV0xjWi9MQUpzSzl0RkdlaWVBaTNFOVlGMFYzRlBxWUZpc1NsZU9EYkZpa2k0V0FUYlZ0b0VHbmVndTlvbWFuUDRQNnZHemNTV0RPSHd0dEVraUVYc00wY1hWc2VSTkpsSTJCdzc2YVFrWHlacUVZNXk1NUxFZ2RndXo1bERSRm9xTlVsRHdtY3JLTVQ3RzI4d1JEalFFZUVBNFlBY3pRR2FBM0kwQjJnT3lORWNvRGtnUjNPQTVvQWN6UUdhQTNJMEIyZ095TkVjb0RrZ1IzT0E1b0FjelFHYUEzSTBCMmdPeU5FY29Ea2dSM09nby84QjdSRmlvREp5bXdNQUFBQUFTVVZPUks1Q1lJST0iLCAic2l6ZXMiOiAiMTgweDE4MCIsICJ0eXBlIjogImltYWdlL3BuZyJ9XX0=">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+/* Plan: same ink and vermilion as the habit app. One job: a huge tap target and a huge number. */
+:root{
+  --paper:#EDF0F4; --card:#FFFFFF; --ink:#101B2B; --mute:#56667C; --line:#D3DAE4; --soft:#E3E8EF;
+  --accent:#D63B22; --accent-press:#B82F19; --on-accent:#FFFFFF;
+  --display:'Bricolage Grotesque','Avenir Next',ui-rounded,system-ui,sans-serif;
+  --body:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#0B1320; --card:#142033; --ink:#EAF0F7; --mute:#93A2B8; --line:#26354D; --soft:#1B2A41;
+    --accent:#FF6F55; --accent-press:#E85C42; --on-accent:#0B1320; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0B1320; --card:#142033; --ink:#EAF0F7; --mute:#93A2B8; --line:#26354D; --soft:#1B2A41;
+  --accent:#FF6F55; --accent-press:#E85C42; --on-accent:#0B1320; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.45 var(--body);-webkit-tap-highlight-color:transparent;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overflow:hidden;-webkit-font-smoothing:antialiased}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,p{margin:0;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.app{height:100%;max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:12px;padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;flex:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:44px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);padding:0 16px;display:flex;align-items:center;gap:8px;font-weight:600;max-width:70vw}
+.chip .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chip .v{font:800 15px/1 var(--display);color:var(--mute);font-variant-numeric:tabular-nums}
+.chip[aria-current="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.chip[aria-current="true"] .v{color:var(--paper);opacity:.75}
+.chip.add{padding:0 14px;color:var(--accent);border-style:dashed;border-color:var(--accent);background:transparent}
+.chip.add svg{width:20px;height:20px}
+.head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:none}
+.head h1{font:700 20px/1.2 var(--display);letter-spacing:-.01em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dots-btn{width:44px;height:44px;flex:none;border-radius:14px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center}
+.dots-btn svg{width:22px;height:22px}
+.num{flex:none;text-align:center;font:800 132px/1 var(--display);letter-spacing:-.05em;font-variant-numeric:tabular-nums;padding:4px 0;transform-origin:center}
+.num.d5{font-size:104px}.num.d6{font-size:84px}.num.d7{font-size:70px}.num.d8{font-size:60px}.num.d9{font-size:52px}
+.tap{flex:1;min-height:150px;border:0;border-radius:36px;background:var(--accent);color:var(--on-accent);font:800 64px/1 var(--display);letter-spacing:-.03em;display:grid;place-items:center;box-shadow:0 14px 0 -2px var(--accent-press);transition:transform .06s,box-shadow .06s,background .06s;margin-bottom:12px}
+.tap:active,.tap.down{transform:translateY(10px);box-shadow:0 4px 0 -2px var(--accent-press);background:var(--accent-press)}
+.goal{flex:none;display:flex;flex-direction:column;gap:6px;min-height:36px;justify-content:center}
+.goal[hidden]{display:none}
+.goal .t{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
+.goal .t b{font:700 14px/1 var(--display);color:var(--ink)}
+.goal .bar{height:10px;border-radius:99px;background:var(--soft);overflow:hidden}
+.goal .bar i{display:block;height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .2s}
+.goal.done .t span{color:var(--accent);font-weight:600}
+.hd-btns{display:flex;gap:8px;flex:none}
+.dots-btn[aria-pressed="false"]{color:var(--mute)}
+.hint{font-size:13.5px;color:var(--mute)}
+@media (max-height:700px){.num{font-size:96px}.num.d5{font-size:84px}}
+.steps{display:flex;gap:8px;flex:none}
+.steps button{flex:1;min-height:44px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);font:700 16px/1 var(--display)}
+.steps button[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent);color:var(--accent)}
+.ctrl{display:flex;gap:10px;flex:none}
+.btn{flex:1;min-height:52px;border-radius:14px;border:1px solid var(--line);background:var(--card);padding:0 16px;font-weight:600}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-family:var(--display);font-weight:700;font-size:17px}
+.btn.primary:disabled{opacity:.4}
+.btn.danger{color:var(--accent);border-color:var(--accent)}
+.btn.armed{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.note{font-size:13px;color:var(--mute);padding:10px 12px;border-radius:12px;background:var(--soft);flex:none}
+.note[hidden]{display:none}
+.back-drop{position:fixed;inset:0;background:rgba(8,14,24,.5);z-index:30;display:flex;align-items:flex-end;justify-content:center;animation:fade .18s ease-out;-webkit-user-select:auto;user-select:auto}
+.back-drop[hidden]{display:none}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.sheet{width:100%;max-width:560px;background:var(--paper);border-radius:24px 24px 0 0;padding:20px max(16px,env(safe-area-inset-right)) calc(20px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));display:flex;flex-direction:column;gap:16px;animation:up .25s ease-out}
+@keyframes up{from{transform:translateY(40px)}to{transform:none}}
+.sheet h2{font:800 24px/1.1 var(--display);letter-spacing:-.02em}
+.field{display:flex;flex-direction:column;gap:8px}
+.field label{font-size:14px;font-weight:600;color:var(--mute)}
+.field input{width:100%;min-height:52px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);padding:12px 14px;font-size:16px}
+.row{display:flex;gap:10px}
+</style>
+<div class="app">
+  <nav class="chips" id="chips" aria-label="Counters"></nav>
+  <div class="head"><h1 id="title"></h1>
+    <div class="hd-btns">
+      <button class="dots-btn" id="sound-btn" type="button" aria-pressed="true" aria-label="Sound"><svg id="sound-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></svg></button>
+      <button class="dots-btn" id="edit-btn" type="button" aria-label="Counter settings: name, target, delete"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></button>
+    </div>
+  </div>
+  <div class="num" id="num" role="status" aria-live="polite" aria-label="Count">0</div>
+  <div class="goal" id="goal" hidden><div class="t"><span id="goal-l"></span><b id="goal-r"></b></div><div class="bar" role="presentation"><i id="goal-bar"></i></div></div>
+  <button class="tap" id="tap" type="button">+1</button>
+  <div class="steps" id="steps" role="group" aria-label="Amount added per tap"></div>
+  <div class="ctrl">
+    <button class="btn" id="undo" type="button">Undo last</button>
+    <button class="btn danger" id="reset" type="button">Reset to 0</button>
+  </div>
+  <p class="note" id="note" hidden>This view blocks saving, so counts are lost when you close it. Add the app to your Home Screen to keep them.</p>
+</div>
+<div class="back-drop" id="wrap" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+
+<script>
+(function(){
+'use strict';
+var KEY = 'clicker.v1', STEPS = [1,5,10], persisted = true;
+var state = load() || fresh();
+
+function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2,6); }
+function fresh(){ var c = { id:uid(), name:'Clicks', value:0, step:1, target:0, log:[] }; return { v:1, active:c.id, sound:true, counters:[c] }; }
+function load(){
+  try {
+    var d = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if (!d || !Array.isArray(d.counters) || !d.counters.length) return null;
+    var cs = d.counters.map(function(c){
+      return { id: String(c.id || uid()), name: String(c.name || 'Counter').slice(0,30), value: Number.isFinite(c.value) ? Math.trunc(c.value) : 0,
+        step: STEPS.indexOf(c.step) >= 0 ? c.step : 1, target: (Number.isFinite(c.target) && c.target > 0) ? Math.trunc(c.target) : 0,
+        log: Array.isArray(c.log) ? c.log.filter(Number.isFinite).slice(-200) : [] };
+    });
+    var act = cs.some(function(c){ return c.id === d.active; }) ? d.active : cs[0].id;
+    return { v:1, active:act, sound: d.sound !== false, counters:cs };
+  } catch(e){ return null; }
+}
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); persisted = true; } catch(e){ persisted = false; } }
+function cur(){ return state.counters.filter(function(c){ return c.id === state.active; })[0] || state.counters[0]; }
+function $(id){ return document.getElementById(id); }
+function h(tag, attrs){
+  var e = document.createElement(tag); attrs = attrs || {};
+  Object.keys(attrs).forEach(function(k){ var v = attrs[k]; if (v === false || v == null) return;
+    if (k === 'class') e.className = v; else if (k.indexOf('on') === 0) e.addEventListener(k.slice(2), v); else e.setAttribute(k, v === true ? '' : v); });
+  for (var i = 2; i < arguments.length; i++) [].concat(arguments[i]).forEach(function(c){ if (c == null || c === false) return; e.append(c.nodeType ? c : document.createTextNode(c)); });
+  return e;
+}
+function fmt(n){ return n.toLocaleString(); }
+
+function render(){
+  var c = cur();
+  var chips = $('chips'); chips.replaceChildren();
+  state.counters.forEach(function(x){
+    chips.append(h('button', { class:'chip', type:'button', 'aria-current': String(x.id === state.active), onclick:function(){ state.active = x.id; save(); render(); } },
+      h('span', { class:'nm' }, x.name), h('span', { class:'v' }, fmt(x.value))));
+  });
+  chips.append(h('button', { class:'chip add', type:'button', 'aria-label':'New counter', onclick:openNew },
+    (function(){ var s = document.createElement('span'); s.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>'; return s.firstChild; })()));
+  $('title').textContent = c.name;
+  var n = $('num'); n.textContent = fmt(c.value);
+  var len = String(c.value).length; n.className = 'num' + (len >= 5 ? ' d' + Math.min(len, 9) : '');
+  $('tap').textContent = '+' + c.step;
+  $('tap').setAttribute('aria-label', 'Add ' + c.step + ' to ' + c.name);
+  var steps = $('steps'); steps.replaceChildren();
+  STEPS.forEach(function(s){ steps.append(h('button', { type:'button', 'aria-pressed':String(c.step === s), onclick:function(){ c.step = s; save(); render(); } }, 'Add ' + s)); });
+  $('undo').disabled = !c.log.length;
+  var g = $('goal');
+  if (c.target > 0){
+    var done = c.value >= c.target;
+    g.hidden = false; g.className = 'goal' + (done ? ' done' : '');
+    $('goal-l').textContent = done ? 'Target reached' : fmt(c.target - c.value) + ' to go';
+    $('goal-r').textContent = fmt(c.value) + ' / ' + fmt(c.target);
+    $('goal-bar').style.width = Math.max(0, Math.min(100, Math.round(c.value / c.target * 100))) + '%';
+  } else { g.hidden = true; }
+  var sb = $('sound-btn'); sb.setAttribute('aria-pressed', String(state.sound));
+  sb.setAttribute('aria-label', state.sound ? 'Sound on. Tap to mute' : 'Sound off. Tap to unmute');
+  $('sound-ic').innerHTML = state.sound
+    ? '<path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/>'
+    : '<path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M16 9l5 6M21 9l-5 6"/>';
+  $('note').hidden = persisted;
+  var r = $('reset'); r.classList.remove('armed'); r.textContent = 'Reset to 0'; r.dataset.armed = '';
+  var active = chips.querySelector('[aria-current="true"]'); if (active && active.scrollIntoView) { try { active.scrollIntoView({ inline:'nearest', block:'nearest' }); } catch(e){} }
+}
+
+function bump(){
+  var n = $('num');
+  try { n.animate([{ transform:'scale(1.07)' }, { transform:'scale(1)' }], { duration:130, easing:'ease-out' }); } catch(e){}
+}
+/* Sound is made with the Web Audio API, so there are no sound files. It must start from a tap. */
+var AC = null;
+function audio(){
+  if (!AC){ var C = window.AudioContext || window.webkitAudioContext; if (!C) return null; try { AC = new C(); } catch(e){ return null; } }
+  if (AC.state === 'suspended' && AC.resume) { try { AC.resume(); } catch(e){} }
+  return AC;
+}
+function tick(){
+  var a = audio(); if (!a) return; var t = a.currentTime;
+  var o = a.createOscillator(), g = a.createGain();
+  o.type = 'triangle'; o.frequency.setValueAtTime(1500, t); o.frequency.exponentialRampToValueAtTime(700, t + 0.04);
+  g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.35, t + 0.003); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.06);
+  o.connect(g); g.connect(a.destination); o.start(t); o.stop(t + 0.08);
+}
+function strike(a, t, f){
+  var master = a.createGain(); master.gain.value = 0.55; master.connect(a.destination);
+  [[1,1],[2.76,0.5],[5.4,0.25],[8.93,0.12]].forEach(function(p){
+    var o = a.createOscillator(), g = a.createGain();
+    o.type = 'sine'; o.frequency.value = f * p[0];
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.4 * p[1], t + 0.006); g.gain.exponentialRampToValueAtTime(0.0001, t + 1.8 / (p[0] > 3 ? 2 : 1));
+    o.connect(g); g.connect(master); o.start(t); o.stop(t + 1.9);
+  });
+}
+function bell(){
+  var a = audio(); if (!a) return; var t = a.currentTime + 0.02;
+  strike(a, t, 880); strike(a, t + 0.5, 880); strike(a, t + 1.0, 1175);
+}
+$('tap').addEventListener('click', function(){
+  var c = cur(), prev = c.value;
+  c.value += c.step; c.log.push(c.step); if (c.log.length > 200) c.log.shift();
+  var hit = c.target > 0 && prev < c.target && c.value >= c.target;
+  if (state.sound) { if (hit) bell(); else tick(); } else audio();
+  save(); render(); bump();
+});
+$('sound-btn').addEventListener('click', function(){
+  state.sound = !state.sound; save(); render(); if (state.sound) tick();
+});
+$('undo').addEventListener('click', function(){
+  var c = cur(); var d = c.log.pop(); if (d == null) return;
+  c.value -= d; save(); render();
+});
+$('reset').addEventListener('click', function(){
+  var r = $('reset');
+  if (r.dataset.armed !== '1'){ r.dataset.armed = '1'; r.classList.add('armed'); r.textContent = 'Tap again to reset'; setTimeout(function(){ if (r.dataset.armed === '1'){ r.dataset.armed = ''; r.classList.remove('armed'); r.textContent = 'Reset to 0'; } }, 3000); return; }
+  var c = cur(); c.value = 0; c.log = []; save(); render();
+});
+
+var lastFocus = null;
+function openSheet(nodes){ lastFocus = document.activeElement; $('sheet').replaceChildren.apply($('sheet'), nodes); $('wrap').hidden = false; }
+function closeSheet(){ $('wrap').hidden = true; if (lastFocus && lastFocus.focus) lastFocus.focus(); }
+$('wrap').addEventListener('click', function(e){ if (e.target === $('wrap')) closeSheet(); });
+document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !$('wrap').hidden) closeSheet(); });
+
+function counterForm(title, c, cta, onSave, extra){
+  var name = h('input', { type:'text', id:'cname', maxlength:'30', value:c ? c.name : '', autocomplete:'off', enterkeyhint:'next', placeholder:'Visitors, laps, reps…' });
+  var target = h('input', { type:'text', id:'ctarget', inputmode:'numeric', pattern:'[0-9]*', maxlength:'7', value:(c && c.target) ? String(c.target) : '', autocomplete:'off', enterkeyhint:'done', placeholder:'No target' });
+  var ok = h('button', { class:'btn primary', type:'button' }, cta);
+  function sync(){ ok.disabled = !name.value.trim(); }
+  function go(){
+    var n = name.value.trim(); if (!n) return;
+    var t = parseInt(target.value.replace(/\D/g, ''), 10) || 0;
+    onSave(n, t);
+  }
+  name.addEventListener('input', sync);
+  target.addEventListener('input', function(){ target.value = target.value.replace(/\D/g, '').slice(0,7); });
+  [name, target].forEach(function(i){ i.addEventListener('keydown', function(e){ if (e.key === 'Enter'){ e.preventDefault(); go(); } }); });
+  ok.addEventListener('click', go); sync();
+  openSheet([ h('h2', {}, title),
+    h('div', { class:'field' }, h('label', { for:'cname' }, 'Name'), name),
+    h('div', { class:'field' }, h('label', { for:'ctarget' }, 'Target (optional)'), target, h('p', { class:'hint' }, 'A bell rings when you reach it. Turn sound on with the speaker button.')),
+    h('div', { class:'row' }, h('button', { class:'btn', type:'button', onclick:closeSheet }, 'Cancel'), ok), extra || null ]);
+  setTimeout(function(){ name.focus(); }, 60);
+}
+function openNew(){
+  counterForm('New counter', null, 'Create', function(name, t){
+    var c = { id:uid(), name:name, value:0, step:1, target:t, log:[] }; state.counters.push(c); state.active = c.id; save(); closeSheet(); render();
+  });
+}
+$('edit-btn').addEventListener('click', function(){
+  var c = cur(), armed = false;
+  var del = h('button', { class:'btn danger', type:'button' }, 'Delete this counter');
+  if (state.counters.length < 2){ del.disabled = true; del.textContent = 'Keep at least one counter'; }
+  del.addEventListener('click', function(){
+    if (!armed){ armed = true; del.classList.add('armed'); del.textContent = 'Tap again to delete for good'; return; }
+    state.counters = state.counters.filter(function(x){ return x.id !== c.id; }); state.active = state.counters[0].id; save(); closeSheet(); render();
+  });
+  var test = h('button', { class:'btn', type:'button', onclick:bell }, 'Play the bell to test');
+  counterForm('Counter settings', c, 'Save', function(name, t){ c.name = name; c.target = t; save(); closeSheet(); render(); }, h('div', { class:'field' }, test, del));
+});
+
+if (!persisted) {}
+save();
+render();
+})();
+</script>
+</body>
+</html>
